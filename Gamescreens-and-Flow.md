@@ -1,1 +1,1 @@
-[Battleships 1](images/Battleships1)
+[[images/Battleships1.png]]
