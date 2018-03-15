@@ -3,7 +3,7 @@ Captain "some name" and his trusty fleet of battle ships are patrolling the seas
 
 
 ## Target Platform
-
+The target platform for this game is a chrome plug-in extension. 
 
 
 ## Visual style
