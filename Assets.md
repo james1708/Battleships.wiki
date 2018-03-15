@@ -1,4 +1,3 @@
-## Assets 
 * Explosion - for hit
 * Water Splash - for missed hit
 * 1 XX-Large
