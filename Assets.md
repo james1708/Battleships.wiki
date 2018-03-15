@@ -14,6 +14,6 @@
 
 * Explosion - for hit
 * Splash - for miss
-* Epic Battle Music - for anticipation
+* Epic Retro Battle Music - for anticipation
 * Ecstatic Horm - for player victory
 * Disappointment Trumpet - for player lose
