@@ -6,5 +6,5 @@ Welcome to the Battleships wiki!
 1. Samadhi Perera
 
 ## Title
-Battleships
+
 This game design document describes the Battleships game which is a guessing game between two players
