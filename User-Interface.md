@@ -1,5 +1,9 @@
-### The user is presented with a menu upon opening the game
+### Game Opening
 [[images/Battleships1.png]]
-### The user can play a 2 player game with a friend or the computer
+The user will have the option of selecting whether they wish to play against the computer, a friend or to quit the game
+### Set Up
+[[images/BattleshipsSetup.png]]
+After the player has made their selection of who they with to challenge, they begin setting up their respective battleships on the screen grid
+### Attack and Response
 
-### The user begins by placing ships on and around the playing field
+### End of Game
