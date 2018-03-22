@@ -6,5 +6,5 @@ Captain "some name" and his trusty fleet of battle ships are patrolling the seas
 The target platform for this game is a chrome plug-in extension. 
 
 
-## Visual style
-Emulate the classical board game style by a modern 8-bit visual style
+## Visual & Audio Style
+Emulate the classical board game style by a modern 8-bit visual style that rocks a up-beat old school fps sound track, similar to that of doom.
