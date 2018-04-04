@@ -27,7 +27,7 @@
 * Mouse X position does not match screen selection.
 * Ship rotate button shuffles all the positions of the ships
 * No ability to accurately place ships in desired position
-* Cannot start game while middle ship is selected
+* Inconsistent starting of the game button
 
 ### Gameplay
 * Text when player hit says "AI destroyed enemy X"
