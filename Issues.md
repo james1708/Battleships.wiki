@@ -3,7 +3,25 @@
 ## Code
 * No case option available for selecting easy difficulty within StartGame method
 * A lot of sections of code have been commented out and are no longer functional to the project, whether this is intentionally done to improve the functionality of the project or to hinder it is unknown
-* * DeploymentController.vb, 118
+
+## Commented out sections
+* DeploymentController.vb, 118-119
+* DeploymentController.vb, 122-123
+* DeploymentController.vb, 133-135
+* DeploymentController.vb, 138-139
+* DeploymentController.vb, 146-147
+
+* GameResources.vb, 185
+* GameResources.vb, 192
+
+* MenuController.vb, 117
+* MenuController.vb, 127
+* MenuController.vb, 140
+* MenuController.vb, 175
+
+* UtilityFunctions.vb, 101
+* UtilityFunctions.vb, 121
+
 ## Game
 ### Board Setup Screen
 * Mouse X position does not match screen selection.
