@@ -1,5 +1,8 @@
 # Issues Found
 
+## Code
+* No case option available for selecting easy difficulty within StartGame method
+
 ## Board Setup Screen
 * Mouse X position does not match screen selection.
 * Ship rotate button shuffles all the positions of the ships
