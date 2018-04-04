@@ -2,6 +2,7 @@
 
 ## Code
 * No case option available for selecting easy difficulty within StartGame method
+* A lot of sections of code have been commented out and are no longer functional to the project, whether this is intentionally done to improve the functionality of the project or to hinder it is unknown
 
 ## Board Setup Screen
 * Mouse X position does not match screen selection.
