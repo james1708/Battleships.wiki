@@ -32,7 +32,7 @@
 ### Gameplay
 * Text when player hit says "AI destroyed enemy X"
 * Once a ship has been hit both player and AI get another shot until the ship is destroyed
-* Once AI has hit a ship it will never miss a shot until the ship has been sunken
+* Once AI has hit a ship it will never miss a shot until the ship has been sunken while playing on hard
 
 ### High Scores
 * High scores don't save
