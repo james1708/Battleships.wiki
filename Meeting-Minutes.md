@@ -1,15 +1,15 @@
 # Minutes
+## Meeting I
 Date/Location: 22-Mar-2018, EN310
 Attendees: David, James, Samadhi
 Start Time: 10:45
 End Time: 11:15
 
-## Decisions
+### Decisions
 * Tasks were ordered and grouped together depending on whether the tasks could be completed at the same time by the same individual and by what tasks were dependent on other tasks.
 * Tasks were given out to each of the group members depending on the conditions that were discussed
 
-Actions
-=======
+### Actions
 * (D1) Creating a Trello board and inviting the other group members (David)
 * (D2) Create a Toggl page and invite the other group members (Samadhi)
 * (D3) Adding the VB.Net code to the git hub repository (James)
