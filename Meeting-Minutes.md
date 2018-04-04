@@ -1,8 +1,11 @@
 # Minutes
 ## Meeting I
 Date/Location: 22-Mar-2018, EN310
+
 Attendees: David, James, Samadhi
+
 Start Time: 10:45
+
 End Time: 11:15
 
 ### Decisions
