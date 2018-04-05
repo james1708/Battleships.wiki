@@ -1,6 +1,9 @@
-## File Name	              ## Description
-DeploymentController.vb	      Controls the players actions during the deployment phase
-DiscoveryController.vb	      Handles input during the discovery phase of the game.
+
+* DeploymentController.vb	      
+Controls the players actions during the deployment phase
+
+* DiscoveryController.vb	      
+Handles input during the discovery phase of the game.
 EndingGameController.vb	      Manages the interactions at the end of the game
 GameController.vb	      Controls the game, manages user input, displays the current state of the game
 GameLogic.vb	              Main file handling all the user input, opening and closing the windows
