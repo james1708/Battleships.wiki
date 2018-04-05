@@ -26,8 +26,10 @@ them down in a list (David)
 ## Meeting II
 Date/Location: 5-Apr-2018, EN310
 
-Attendees: David, James, Samadhi
+Attendees: David, Samadhi
 
-Start Time:
+Start Time: 11:00
 
 End Time:
+
+### Decisions
