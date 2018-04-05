@@ -22,3 +22,12 @@ End Time: 11:15
 * (D7) Going through the entire code base to identify obvious TODO, BUG or FIXME comments and put
 them down in a list (David)
 * (D8) Going through all of the code to determine how much existing documentation is available and how useful it is (David)
+
+## Meeting II
+Date/Location: 5-Apr-2018, EN310
+
+Attendees: David, James, Samadhi
+
+Start Time:
+
+End Time:
