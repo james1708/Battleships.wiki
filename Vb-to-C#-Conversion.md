@@ -9,34 +9,34 @@ Carlo's Ag Code Translator is a free online tool that accepts both file input an
 * accepts complete file input
 * converts C#, VB.net, typescript, Java
 ### cons:
-*struggles with operator overloading converting
-*cannot convert entire projects
-*doesn't ensure all code paths return values for properties/methods
+* struggles with operator overloading converting
+* cannot convert entire projects
+* doesn't ensure all code paths return values for properties/methods
 
 ## DeveloperFusion
 _url:https://www.developerfusion.com/tools/convert/csharp-to-vb/_
 Like Carlo'sAG DeveloperFusion offers a free online tool that allows you to enter code snippets and convert them being code standards.
 ### pros:
 * free
-*converts between C#, VB.net, Python, Ruby
-*doesn't ensure all code paths return values for properties/methods
+* converts between C#, VB.net, Python, Ruby
+* doesn't ensure all code paths return values for properties/methods
 ### cons:
-*cannot convert entire files, only accepts text entry
-*struggles with operator overloading converting
-*cannot convert entire projects
-*doesn't ensure all code paths return values for properties/methods
+* cannot convert entire files, only accepts text entry
+* struggles with operator overloading converting
+* cannot convert entire projects
+* doesn't ensure all code paths return values for properties/methods
 
 ##Tangible Software Solutions
 _url:https://www.tangiblesoftwaresolutions.com/_
 Tangible Software Solutions offer a program that converts between C# and VB.net with a paid version and a 15 day trial version. 
 ### pros:
-*converts between C# and VBnet
-*can convert entire projects and code bases
-*can accomodate operator overloading
-*ensures all code path's return values
+* converts between C# and VBnet
+* can convert entire projects and code bases
+* can accomodate operator overloading
+* ensures all code path's return values
 ### cons:
-*paid or limited trial
-*does not convert a wide range of code standards.
+* paid or limited trial
+* does not convert a wide range of code standards.
 
 ## Decision
 Due to the limited student budget it isn't feasible to purchase software specifically for our project application, instead it is more ideal, although there are issues involved in accuracy and how much of the code base it can convert at once, to use one of the free online tools found to convert the code base in smaller increments. Carlo's Ag has been seen to be the more reliable code converter and being able to upload entire files is much more efficient but when there are issues it can be helpful to try DeveloperFusion's converter as well. 
