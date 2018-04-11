@@ -3,6 +3,7 @@ There are multiple tools, both free and paid, available online to assist in conv
 
 ## Carlo's Ag Code Translator 
 _url: http://www.carlosag.net/Tools/CodeTranslator/_
+
 Carlo's Ag Code Translator is a free online tool that accepts both file input and basic text input and returns a converted output in either C# or VB code. 
 ### pros:
 * free
@@ -15,7 +16,8 @@ Carlo's Ag Code Translator is a free online tool that accepts both file input an
 
 ## DeveloperFusion
 _url:https://www.developerfusion.com/tools/convert/csharp-to-vb/_
-Like Carlo'sAG DeveloperFusion offers a free online tool that allows you to enter code snippets and convert them being code standards.
+
+Like Carlo'sAG DeveloperFusion offers a free online tool that allows you to enter code snippets and convert them between code standards.
 ### pros:
 * free
 * converts between C#, VB.net, Python, Ruby
@@ -28,6 +30,7 @@ Like Carlo'sAG DeveloperFusion offers a free online tool that allows you to ente
 
 ## Tangible Software Solutions
 _url:https://www.tangiblesoftwaresolutions.com/_
+
 Tangible Software Solutions offer a program that converts between C# and VB.net with a paid version and a 15 day trial version. 
 ### pros:
 * converts between C# and VBnet
