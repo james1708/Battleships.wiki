@@ -30,6 +30,16 @@ Attendees: David, Samadhi
 
 Start Time: 11:00
 
-End Time:
+End Time: 11:15
 
 ### Decisions
+* Start and complete the conversion of VB to C# for the battleship project
+* Documentation of the code base
+
+### Actions
+* (R1) The tools that we would use would be DeveloperFusion and Carlo's Arg, as well a some manual conversion
+* (R2) The coding standard used will be highlighted in the wiki section
+* (D1) James will add and added the tutor to the GitHub repo, David added the tutor to Trello
+* (D2) Everyone will work on the code conversion
+* (D3) Everyone will work on the missing documentation
+* (D4) David and James will be responsible for the code valiadation
