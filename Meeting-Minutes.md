@@ -43,3 +43,53 @@ End Time: 11:15
 * (D2) Everyone will work on the code conversion
 * (D3) Everyone will work on the missing documentation
 * (D4) David and James will be responsible for the code valiadation
+
+## Meeting III
+Date/Location: 12-April-2018, EN310
+
+Attendees: James, David
+
+Start Time: 11:00
+
+End Time: 11:20
+
+### Updates
+* Code has been converted from VB.Net to C#
+* Documentation not completed
+* Code validates but functional issues present
+
+### Summary of Iteration 1
+* Code base converted and working with various functional issues but compiles and runs
+* Not enough emphasis was put on creating meaningful documentation, meaning team members could have had a better understanding of the way the code operates which would have made converting and fixing errors in the code a lot quicker and more efficient.
+* A solid list of tasks and appropriate delegation meant everyone had a clear idea of what tasks needed to be completed and what we were responsible for.
+* More discipline in completing tasks in a timely matter would put less stress on meeting deadlines.
+* More communication between meetings would keep everyone on task and make work more efficient and progress between tasks quicker
+ 
+### Decisions
+* Who will debug which sections of converted code base
+* Who will revise existing documentation of code base
+* Who will work on what functional issues of the code
+
+### Actions
+* The Trello board needs to be updated ready for the planned
+iteration. In particular columns for project backlog and
+iteration backlog will be needed.
+
+### Backlog:
+* Fix compile errors in C# code. (completed)
+* Deployment Controller (JH) (completed)
+* Discovery Controller (DF) (completed) 
+* Ending Game Controller (JH)(completed)
+* UtilityFunctions(DF) (completed)
+* Game Controller (JH) (completed)
+* Complete documentation (JH)
+
+### Iteration 2:
+* Mouse X position inaccurate 
+* Ship rotate button  
+* Game start button inconsistent 
+* Game text issues during gameplay 
+* Free shot after ship hit for both teams 
+* No easy bot 
+* High scores don't save 
+* High scores only allow 2 characters 
