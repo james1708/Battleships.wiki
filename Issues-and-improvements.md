@@ -41,6 +41,6 @@
 ## Issues Resolved
 
 # Improvements
-*Addition of a mute button for the music
-*change the hit and miss markers to something more appealing
-*add a key to the player and opponents target grid
+* Addition of a mute button for the music
+* Change the hit and miss markers to something more appealing
+* Add a key to the player and opponents target grid
