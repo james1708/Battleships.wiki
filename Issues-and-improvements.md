@@ -39,8 +39,16 @@
 * High scores only allow 2 characters
 
 ## Issues Resolved
+* No easy bot difficulty
+* high scores don't save
+* High scores only allow 2 characters
+* Ship rotate button shuffles all the positions of the ships (fixed in mouse button mapping)
+* no ability to accurately place ships in desired position (fixed in mouse button mapping)
+* inconsistent starting of game button (fix in mouse button mapping)
+* surrender button doesn't take you anywhere
 
 # Improvements
 * Addition of a mute button for the music
 * Change the hit and miss markers to something more appealing
 * Add a key to the player and opponents target grid
+* Add labels to the deployment buttons
